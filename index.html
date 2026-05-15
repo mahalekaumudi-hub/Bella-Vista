@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Reservation - Bella Vista</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<header class="header">
+    <div class="container">
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Bella Vista</h1>
+                <span class="tagline">Authentic Italian Cuisine</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main>
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h2>Welcome to Bella Vista</h2>
+            <p>Experience the authentic taste of Italy with our handcrafted dishes and warm atmosphere.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#contact" class="btn btn-secondary">Make a Reservation</a>
+            </div>
+        </div>
+    </section>
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            <p class="section-sub-title">Discover Our Carefully Crafted Dishes</p>
+            <div class="menu-categories">
+                <div class="menu-category">
+                    <h3>Appetizers</h3>
+
+                    <div class="menu-items">
+                        <div class="menu-item">
+
+                            <div class="menu-item-info">
+                                <h4>Bruschetta</h4>
+                                <p>Fresh tomatoes, basil, and mozzarella on toasted bread.</p>
+                            </div>
+                            <span class="price">$12</span>
+                        </div>
+
+                        <div class="menu-items">
+                            <div class="menu-item">
+
+                                <div class="menu-item-info">
+
+                                    <h4>Antipasto Platter</h4>
+                                    <p>A selection of cured meats, cheeses, and marinated vegetables.</p>
+                                </div>
+                                <span class="price">$15</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+    <section id='about' class="about">
+        <div class="container">
+            <h2 class="section-title">About Bella Vista</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Our Story</h3>
+                    <p>Founded in 1985 by the rossi Family. bella vista has been serving authentic indian cuisisne
+                        for over three decades.our passion for traditional recipes and fresh ingredients has been
+                        made us a beloved destination for food lovers. </p>
+                    <p>Every dis is prepared with the love and attention to detail,using recipies passed dowm
+                        through generations of italian chefs.</p>
+
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1613274554329-70f997f5789f?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8cmVzdGF1cmFudCUyMGludGVyaW9yfGVufDB8fDB8fHww"
+                        alt="Restaurant interior">
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">contact Us"</h2>
+            <div class="contact-content"></div>
+        </div>
+    </section>
+
+<body>
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="contact-container">
+            <!-- Left Side: Contact Information -->
+            <div class="contact-info">
+                <h2 class="contact-title">Get In Touch</h2>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <h3>Address</h3>
+                        <p>123 Italian Street, City Center, NY 10001</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Phone</h3>
+                        <p>(555) 123-4567</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <p>info@bellavista.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: Reservation Form -->
+            <div class="reservation-form-container">
+                <h2 class="reservation-title">Make a Reservation</h2>
+                <form class="reservation-form">
+                    <div class="form-group">
+                        <label for="fullname">Full Name *</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Your Full Name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Reservation Date *</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Time *</label>
+                            <input type="time" id="time" name="time" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guests">Number of Guests *</label>
+                        <input type="number" id="guests" name="guests" min="1" max="20" placeholder="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="requests">Special Requests</label>
+                        <textarea id="requests" name="requests"
+                            placeholder="Any special requests or dietary restrictions?" rows="4"></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Submit Reservation</button>
+                </form>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
