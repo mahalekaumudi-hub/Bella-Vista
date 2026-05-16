@@ -63,8 +63,6 @@ Through this project, I practiced:
 * Improve accessibility
 * Convert the project into React
 
-## Live demo
-https://luminous-souffle-973052.netlify.app/
 
 ## Author
 
